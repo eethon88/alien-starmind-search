@@ -1,0 +1,8 @@
+# Python 3.10+
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14      # needed to read/write the cached pandas pickles
+matplotlib>=3.7
+astropy>=5.3
+astroquery>=0.4.7
+requests>=2.28
