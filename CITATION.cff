@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Hunting the Alien Starmind: a search for Dyson-swarm waste heat within 100 pc"
+type: software
+authors:
+  - family-names: Jewis
+    given-names: James
+    affiliation: "Independent researcher, Kent, UK"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add your ORCID iD and uncomment
+version: "1.0.0"
+date-released: "2026-12-10"
+# doi: 10.5281/zenodo.XXXXXXX   # TODO: add the Zenodo DOI after the first release
+repository-code: "https://github.com/eethon88/alien-starmind-search"
+license: MIT
+keywords:
+  - technosignatures
+  - SETI
+  - Dyson sphere
+  - infrared excess
+  - Gaia
+  - WISE
+  - NEOWISE
+  - ZTF
+abstract: >-
+  Code and result tables for a citizen-science search of 372,226 Gaia DR3 stars within
+  100 pc for Dyson-swarm waste heat (WISE warm excess, optical under-luminosity, AKARI/IRAS
+  far-infrared excess) and a NEOWISE/ZTF light-curve test of directional radiators.
+  No technosignature was found; five stars are listed for follow-up. Code is MIT-licensed;
+  data, figures and text are CC BY 4.0.

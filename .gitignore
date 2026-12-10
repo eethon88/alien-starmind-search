@@ -1,0 +1,47 @@
+# Python / environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Large downloads and intermediates (rebuilt by the scripts)
+data/chunks/
+data/gaia.csv.gz
+data/allwise.csv.gz
+data/tmass.csv.gz
+data/akari_fis.tsv
+data/iras_psc.tsv
+data/merged.pkl
+data/page_tables.json
+round2/chunks/
+round2/dr4_phot.csv.gz
+round2/dr4_merged.pkl
+round2/dr4_epoch/
+round2/ep_*.bin
+round2/targets_all.csv
+round2/ztf_old/
+*.pkl
+
+# Light curves: keep only the highlighted stars
+round2/ztf/*
+!round2/ztf/2206430119932071936.csv
+!round2/ztf/2536139400439072384.csv
+!round2/ztf/3308700559817832576.csv
+!round2/ztf/4498941035267186304.csv
+round2/neowise/*
+!round2/neowise/2206430119932071936.csv
+!round2/neowise/2536139400439072384.csv
+!round2/neowise/3308700559817832576.csv
+!round2/neowise/4498941035267186304.csv
+!round2/neowise/4755745925980823680.csv
+!round2/neowise/4936999799344230400.csv
+
+# Logs and LaTeX build products
+log*.txt
+round2/log*.txt
+*.aux
+*.log
+*.out
+*.synctex.gz
