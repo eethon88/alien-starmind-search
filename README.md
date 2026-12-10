@@ -1,5 +1,7 @@
 # Hunting the Alien Starmind: a search for Dyson-swarm waste heat within 100 pc
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25058998.svg)](https://doi.org/10.5281/zenodo.25058998)
+
 A citizen-science search of every nearby star in public survey data for the signs of a partial Dyson swarm (a "starmind": a star wrapped in solar-powered computers), followed by a light-curve test of directional radiators.
 
 **Result: no technosignature.** Everything flagged has a natural or likely contaminating explanation. Five stars are listed below for follow-up.
@@ -95,4 +97,4 @@ The analysis code and the manuscript draft were produced with the help of an AI 
 
 ## Citation and licence
 
-If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (the Zenodo DOI will be added on release). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).
+If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (archived on Zenodo: concept DOI [10.5281/zenodo.25058998](https://doi.org/10.5281/zenodo.25058998), v1.0.0 DOI [10.5281/zenodo.25058999](https://doi.org/10.5281/zenodo.25058999)). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).

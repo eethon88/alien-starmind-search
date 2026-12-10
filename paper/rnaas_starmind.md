@@ -35,7 +35,7 @@ These Gaia DR3 sources merit imaging, spectroscopy or TESS photometry:
 
 Caveats: W1/W2 see only radiators hotter than about 600 K, NEOWISE's cadence is six-monthly, and WISE's resolution cannot exclude background galaxies.
 
-**Data availability:** code and results are on GitHub (https://github.com/eethon88/alien-starmind-search) and Zenodo (doi:[DOI TO BE ADDED]).
+**Data availability:** code and results are on GitHub (https://github.com/eethon88/alien-starmind-search) and Zenodo (doi:10.5281/zenodo.25058998).
 
 ![Figure 1](paper_figure.png)
 
