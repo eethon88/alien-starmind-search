@@ -1,6 +1,6 @@
 # A Null Search for Dyson-Swarm Waste Heat within 100 pc, with Five Stars for Follow-up
 
-**James Jewis**, Independent researcher, Kent, UK
+**James Jewiss**, Independent researcher, Kent, UK
 ORCID: [0009-0004-1723-760X](https://orcid.org/0009-0004-1723-760X) · E-mail: [EMAIL ADDRESS TO BE ADDED]
 
 *Research Notes of the AAS manuscript (plain-text version of `rnaas_starmind.tex`; the LaTeX/PDF is the submission copy).*

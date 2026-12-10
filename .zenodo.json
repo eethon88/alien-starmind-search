@@ -4,7 +4,8 @@
   "description": "<p>Code and result tables for a citizen-science search of 372,226 Gaia DR3 stars within 100 pc for the waste heat of a partial Dyson swarm: WISE warm infrared excess (806 stars flagged), optical under-luminosity (3,341 flagged) and AKARI/IRAS far-infrared excess, followed by a NEOWISE + ZTF light-curve test of directional (outward-facing) radiators for 104 stars, with Gaia DR4 summary photometry for 345,407 stars.</p><p>No technosignature was found. Known debris discs were recovered as validation. Five stars are listed for follow-up: Gaia DR3 2206430119932071936, 2536139400439072384, 4936999799344230400, 4498941035267186304 and 4755745925980823680.</p><p>Code: MIT licence. Data tables, figures and text: CC BY 4.0. The analysis code and manuscript draft were prepared with the help of an AI agent under the author's supervision.</p>",
   "creators": [
     {
-      "name": "Jewis, James",
+      "name": "Jewiss, James",
+      "orcid": "0009-0004-1723-760X",
       "affiliation": "Independent researcher, Kent, UK"
     }
   ],

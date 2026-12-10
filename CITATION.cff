@@ -3,7 +3,7 @@ message: "If you use this software or its results, please cite it as below."
 title: "Hunting the Alien Starmind: a search for Dyson-swarm waste heat within 100 pc"
 type: software
 authors:
-  - family-names: Jewis
+  - family-names: Jewiss
     given-names: James
     affiliation: "Independent researcher, Kent, UK"
     orcid: "https://orcid.org/0009-0004-1723-760X"

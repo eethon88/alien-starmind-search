@@ -6,7 +6,7 @@ A citizen-science search of every nearby star in public survey data for the sign
 
 **Result: no technosignature.** Everything flagged has a natural or likely contaminating explanation. Five stars are listed below for follow-up.
 
-Author: James Jewis (independent researcher, Kent, UK). Paper: a *Research Notes of the AAS* manuscript is in [`paper/`](paper/).
+Author: James Jewiss (independent researcher, Kent, UK). Paper: a *Research Notes of the AAS* manuscript is in [`paper/`](paper/).
 
 ## The science in brief
 
