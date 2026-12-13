@@ -131,7 +131,7 @@ AI disclosure: Under my supervision, an AI agent (Grok Bot) wrote and ran the an
 
 This work used data from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); from the Two Micron All Sky Survey; from the Wide-field Infrared Survey Explorer; from the Sloan Digital Sky Survey; from the Kepler mission; from APOGEE and APOKASC-3; and from the Pan-STARRS1 and Digitized Sky Surveys images used to check the position of the leading candidate. It also used the SIMBAD database and VizieR catalogue service (CDS, Strasbourg; CfA mirrors).
 
-Data availability: the scripts, tables and figure are available on GitHub (https://github.com/eethon88/alien-starmind-search, folder darkforest/) and archived on Zenodo [31] (version 3.0.0, doi:10.5281/zenodo.25157208). The code for the companion paper [9] is archived on Zenodo (doi:10.5281/zenodo.25153927).
+Data availability: the scripts, tables and figure are available on GitHub (https://github.com/eethon88/alien-starmind-search, folder darkforest/) and archived on Zenodo [31] (version 3.1.1, doi:10.5281/zenodo.25160161). The code for the companion paper [9] is archived on Zenodo (doi:10.5281/zenodo.25153927).
 
 # References
 
@@ -195,7 +195,7 @@ Data availability: the scripts, tables and figure are available on GitHub (https
 
 [30] J.C. Zinn, M.H. Pinsonneault, D. Huber and D. Stello, "Confirmation of the Gaia DR2 Parallax Zero-point Offset Using Asteroseismology and Spectroscopy in the Kepler Field", Astrophysical Journal, 878, 136, 2019, doi:10.3847/1538-4357/ab1f66.
 
-[31] J. Jewiss, "Hunting the Alien Starmind: Dyson-swarm waste-heat and missing-light searches within 100 pc (version 3.0.0, folder darkforest/)", Zenodo, 2026, doi:10.5281/zenodo.25157208.
+[31] J. Jewiss, "Hunting the Alien Starmind: Dyson-swarm waste-heat and missing-light searches within 100 pc (version 3.1.1, folder darkforest/)", Zenodo, 2026, doi:10.5281/zenodo.25160161.
 
 [32] Gaia Collaboration, A.G.A. Brown, A. Vallenari et al., "Gaia Data Release 4: Content and Properties", Astronomy & Astrophysics, accepted, 2026, arXiv:2612.06191. Data: ESA Gaia archive, https://gea.esac.esa.int/archive/. No journal DOI was available when this reference was checked.
 
