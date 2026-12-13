@@ -106,4 +106,4 @@ The analysis code and the manuscript drafts of both papers were produced with th
 
 ## Citation and licence
 
-If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (archived on Zenodo: concept DOI [10.5281/zenodo.25058998](https://doi.org/10.5281/zenodo.25058998), v1.0.0 DOI [10.5281/zenodo.25058999](https://doi.org/10.5281/zenodo.25058999); v2.0.0 adds the cold-radiator paper). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).
+If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (archived on Zenodo: concept DOI [10.5281/zenodo.25058998](https://doi.org/10.5281/zenodo.25058998), v1.0.0 DOI [10.5281/zenodo.25058999](https://doi.org/10.5281/zenodo.25058999); v2.0.1 adds the cold-radiator paper). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).

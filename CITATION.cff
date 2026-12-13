@@ -7,7 +7,7 @@ authors:
     given-names: James
     affiliation: "Independent researcher, Kent, UK"
     orcid: "https://orcid.org/0009-0004-1723-760X"
-version: "2.0.0"
+version: "2.0.1"
 date-released: "2026-12-13"
 doi: 10.5281/zenodo.25058998   # concept DOI (all versions)
 identifiers:
@@ -32,7 +32,7 @@ abstract: >-
   Code and result tables for a citizen-science search of 372,226 Gaia DR3 stars within
   100 pc for Dyson-swarm waste heat (WISE warm excess, optical under-luminosity, AKARI/IRAS
   far-infrared excess) and a NEOWISE/ZTF light-curve test of directional radiators.
-  No technosignature was found; five stars are listed for follow-up. Version 2.0.0 adds
+  No technosignature was found; five stars are listed for follow-up. Version 2.0.1 adds
   population limits on cold (10-150 K) partial Dyson swarms for 205,621 Gaia DR3 stars from
   AKARI and IRAS, with per-star Herschel limits (folder coldlimits/). Code is MIT-licensed;
   data, figures and text are CC BY 4.0.
