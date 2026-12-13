@@ -1,0 +1,19 @@
+test,statistic,value,p_value,note
+"(i) f_miss spike, candidates z>3 (CMD-all, no IR excess)",max local excess z (window +-0.02),4.6,0.024,at f=0.737: 257 stars vs 193.1 expected; N=1648
+"(i) f_miss dispersion, candidates z>3 (CMD-all, no IR excess)",observed sd / median error,1.26,,>1 means more spread than errors: no sign of a common value
+(i) stars in the f~0.73 spike,fraction with v_tan > 100 km/s (halo-like),0.165,,all candidates: 0.336; ridge stars |z|<2: 0.027; spike median BP-RP 3.52
+"(ii) co-moving candidate pairs (<0.2 pc, similar proper motion)",pairs,6,,likely wide binaries sharing metallicity; one member of each dropped below
+"(ii) spatial, candidates vs matched controls",median 3D nearest-neighbour distance (pc),7.892,0.1,controls: median 7.6709 (5-95% 7.5282-7.8498); N=1642 after dropping wide-binary companions
+"(ii) spatial, candidates vs matched controls",pairs within 10 deg (fraction of all pairs),0.0078,0.704,controls: median 0.0077 (5-95% 0.0076-0.0079); N=1642 after dropping wide-binary companions
+"(ii) spatial, candidates vs matched controls",pairs within 5 pc (per 10^4 pairs),1.4888,0.651,controls: median 1.4311 (5-95% 1.2609-1.6051); N=1642 after dropping wide-binary companions
+"(ii) spatial, candidates vs matched controls",median |sin b|,0.4883,0.007,controls: median 0.5092 (5-95% 0.4975-0.5258); N=1642 after dropping wide-binary companions
+"(iii) quietness, whole 100 pc analysis sample","stars quieter than 4 sigma below their (G, colour) bin median",247,,of 202927; quiet-side sigma 0.070 dex; Gaussian expectation 6.5
+"(iii) quietness, candidates vs matched controls","median dlogV (dex), candidates minus controls",0.013,0.0,"KS test; 1148 candidates, 9532 controls; <0 = quieter"
+(iii) Gaia VARIABLE flag rate,candidates vs controls,0.004 vs 0.034,,
+(iv) blackbody-like near-IR colours,stars on the blackbody curve and >4 sigma off the stellar ridge,63,,of 20633 stars where ridge and blackbody differ by >0.15 mag (BP-RP 1.05-2.05); monochromatic blackbody colours (Cohen+2003 zero points) are approximate
+"(iv) blackbody-like, candidates",candidates usable / blackbody-like,333 / 38,,
+(iv) blackbody-like rate by group,v_tan > 150 km/s (halo-like),24/305,,overall 63/20633
+(iv) blackbody-like rate by group,v_tan < 50 km/s (thin disc),16/15267,,overall 63/20633
+(iv) blackbody-like rate by group,GSP-Spec [M/H] < -0.7,8/878,,overall 63/20633
+(iv) blackbody-like rate by group,candidates,38/333,,overall 63/20633
+(iv) blackbody-like rate by group,candidates with v_tan < 50 km/s,2/25,,overall 63/20633

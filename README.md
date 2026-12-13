@@ -6,12 +6,13 @@ A citizen-science search of every nearby star in public survey data for the sign
 
 **Result: no technosignature.** Everything flagged has a natural or likely contaminating explanation. Five stars are listed below for follow-up.
 
-Author: James Jewiss (independent researcher, Kent, UK). This repository holds two pieces of work:
+Author: James Jewiss (independent researcher, Kent, UK). This repository holds three pieces of work:
 
 | Paper | Folder | What it does |
 |---|---|---|
 | **1. A null search for Dyson-swarm waste heat within 100 pc** (warm WISE excess, optical dimming, far-infrared excess, light-curve test) | repository root, [`round2/`](round2/), [`paper/`](paper/) | Results below under "The science in brief". Manuscript in the *Research Notes of the AAS* format in `paper/`. |
 | **2. Far-infrared limits on cold (10–150 K) partial Dyson swarms around stars within 100 pc** | [`coldlimits/`](coldlimits/) | Hephaistos-style population limits on the fraction of 205,621 Gaia DR3 stars (163,638 of them M dwarfs) that could host a swarm with radiators at 10–150 K, from AKARI and IRAS, plus per-star Herschel depth for DEBRIS and DUNES stars. At 50 K fewer than 8.8×10⁻⁵ of testable stars host a swarm with covering fraction γ ≥ 0.9 (95%). Scripts, tables, figure and the paper (LaTeX and PDF) are in `coldlimits/`; see [`coldlimits/README.md`](coldlimits/README.md). |
+| **3. A missing-light search around nearby stars (Gaia DR3 "dark-forest" test)** | [`darkforest/`](darkforest/) | Population limits on stars that are under-luminous for their interior physics with no infrared excess, from a colour–magnitude ridge with Gaia metallicities and from eclipsing-binary, Kepler asteroseismology and APOKASC-3 benchmarks. Fewer than 0.22% of 20,854 FGK stars hide 30% or more of their light and fewer than 0.014% hide 90% or more (95%, every significant star counted). 22 stars have no obvious explanation and are candidates for a spectrum only, led by 2MASS J17520480+5901114. See [`darkforest/README.md`](darkforest/README.md). |
 
 ## The science in brief
 
@@ -45,7 +46,7 @@ Full shortlists: `data/ranked_candidates.csv` (round 1) and `round2/lc_classifie
 
 ## Repository layout
 
-The cold-radiator work (paper 2) lives in [`coldlimits/`](coldlimits/), with its own README, scripts, tables, figure and paper. The listing below is for paper 1.
+The cold-radiator work (paper 2) lives in [`coldlimits/`](coldlimits/), with its own README, scripts, tables, figure and paper. The missing-light work (paper 3) lives in [`darkforest/`](darkforest/), likewise with its own README, scripts, tables, figures, paper and follow-up notes. The listing below is for paper 1.
 
 ```
 00_sed_model.py … 05_plots.py   Round 1 pipeline (run from the repository root)

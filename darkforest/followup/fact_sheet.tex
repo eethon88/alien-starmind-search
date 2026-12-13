@@ -1,0 +1,71 @@
+\documentclass[9pt]{extarticle}
+\usepackage[a4paper,margin=1.2cm]{geometry}
+\usepackage{graphicx,booktabs,enumitem,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{2pt}
+\setlist{nosep,leftmargin=1.1em}
+\pagestyle{empty}
+\begin{document}
+{\large\textbf{Fact sheet: 2MASS J17520480+5901114 (Gaia DR3 1422997676770676096)}}\hfill {\footnotesize 13 December 2026}\\[-1pt]
+{\footnotesize Candidate for a spectrum from the dark-forest missing-light search (J.\ Jewiss). Also TIC 359388612, AllWISE J175204.77+590111.7. Not a detection: a star 2.4 mag under-luminous for its colour, most likely a metal-poor subdwarf.}
+
+\begin{minipage}[t]{0.52\textwidth}\vspace{0pt}
+\footnotesize
+\begin{tabular}{@{}p{2.55cm}p{4.9cm}@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{Astrometry (Gaia DR3)}}\\
+\midrule
+J2000 & 17h52m04.81s \ $+59^\circ01'11.4''$\\
+Epoch 2016.0 & 17h52m04.76s \ $+59^\circ01'11.75''$ (RA 268.019843, Dec $+59.019931$)\\
+$l,b$ & 87.638$^\circ$, $+30.548^\circ$\\
+Parallax & $12.627\pm0.022$ mas (79.2 pc)\\
+Proper motion & $-24.02,\ +20.16$ mas/yr ($v_\mathrm{tan}=11.8$ km/s)\\
+RV (Gaia) & $-33.8\pm14.4$ km/s (20 transits)\\
+RUWE & 1.02\\
+\texttt{ipd\_frac\_multi\_peak} & 2 (\% of windows double-peaked)\\
+\texttt{ipd\_gof\_harmonic\_amp.} & 0.0155\\
+non-single-star flag & 0; no Gaia neighbour within 10$''$\\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Photometry (Vega unless stated)}}\\
+\midrule
+Gaia $G$, BP, RP & 15.371, 16.383, 14.380 (BP$-$RP 2.004)\\
+2MASS $J,H,K_s$ & 13.092$\pm$0.022, 12.522$\pm$0.031, 12.279$\pm$0.024\\
+AllWISE W1, W2 & 12.101$\pm$0.023, 11.980$\pm$0.021\\
+W3; W4 & 11.766$\pm$0.172 (SNR 6.3); 9.61 is an \emph{upper limit}, not a detection\\
+SDSS (AB) $g,r,i$ & 17.128, 15.484, 14.770 ($u{-}g=2.71$)\\
+$M_G$; $M_{K_s}$ & 10.88; 7.79\\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.46\textwidth}\vspace{0pt}
+\footnotesize
+\textbf{Why it is interesting}
+\begin{itemize}
+\item $2.37$ mag below the single-star ridge at its colour ($\sigma=0.36$ mag, $z=6.7$): missing fraction $f_\mathrm{miss}=0.89$ (0.84--0.92). Strongest of 1,648 significant stars in the 100 pc sample.
+\item Grey dimming: residuals 2.37 (BP), 2.37 (RP), 2.35 ($J$), 2.41 ($H$), 2.37 ($K_s$), 2.31 (W1), 2.23 (W2) mag, equal to within 0.2 mag.
+\item No infrared excess in W1--W3, no AKARI/IRAS detection. Parallax S/N 568; RUWE normal.
+\item Disc-like kinematics (total about 36 km/s), unusual for an extreme subdwarf.
+\item Also on the round-1 grey-dimming shortlist. SIMBAD: no spectral type, one catalogue reference. \textbf{No archival spectrum} (SDSS DR17/19, APOGEE, LAMOST DR10/11, RAVE DR6, Gaia RVS).
+\end{itemize}
+\textbf{Mundane explanations to test}
+\begin{itemize}
+\item Metal-poor M subdwarf: colour says M0.5--M1 ($\approx$3,700 K) but $M_{K_s}$ says M4--M4.5 (0.21 $M_\odot$).
+\item Compromised astrometry or unseen companion (the double-peak flag is small but non-zero).
+\item WD+M composite (red $u{-}g$ and normal BP/RP excess argue against; not modelled).
+\item Blend or bad photometry (no neighbour within 10$''$; same dimming BP to W2).
+\item A true hider cannot be excluded: W3 is low S/N and W4 is only a limit.
+\end{itemize}
+\end{minipage}
+
+\vspace{3pt}
+\textbf{Observation needed} (optical, northern; circumpolar from the UK, best Apr--Oct, $V\approx15.8$):
+\begin{enumerate}
+\item \textbf{Low-resolution spectrum, $R\sim350$--1000, 4,000--8,000 \AA}: spectral type; TiO/CaH band strengths (Gizis 1997; L\'epine et al.\ 2007 $\zeta$) for [Fe/H]; H$\alpha$; any blue continuum from a white dwarf.
+\item \textbf{Radial velocity and double lines} need $R\geq3000$--5000 (SPRAT $R\approx350$ cannot give RV): metallicity, a second set of lines, orbital motion.
+\end{enumerate}
+\textbf{Estimated exposure} (scaled from the Liverpool Telescope SPRAT sensitivity statement of 1 photon/s/\AA\ at V=16.5 at 5500 \AA\ and SDSS fluxes; assumes equal throughput at all wavelengths and no slit loss, so confirm with the LT exposure-time calculator): LT/SPRAT ($R\approx350$, 2.0 m) 2$\times$600 s gives photon-limited S/N $\approx$100 per pixel at 7,500 \AA\ and $\approx$60 at 4,700 \AA; plan about 1 h including acquisition. A 2.5 m (aperture factor 1.6) at $R\approx3000$ needs roughly 10--20 min for S/N $\approx$30--50 per element after allowing about a factor of 4 for slit and efficiency losses; a 4 m about half that. Order-of-magnitude only.
+
+\vspace{2pt}
+\centering\includegraphics[width=0.78\textwidth]{finder_chart.png}\\[-2pt]
+{\scriptsize Finder: Pan-STARRS1 $2'\times2'$ (left) and DSS2 red $5'\times5'$ (right), north up, east left; target circled. G=15.4 star at centre, no brighter neighbour within 10$''$.}
+\end{document}
