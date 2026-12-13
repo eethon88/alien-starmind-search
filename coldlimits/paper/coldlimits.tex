@@ -1,0 +1,134 @@
+%% Draft research note, AASTeX 6.3.1. NOT SUBMITTED. Email address deliberately left as a placeholder.
+\documentclass[twocolumn]{aastex631}
+\usepackage{hyperref}
+\shorttitle{Cold Dyson-swarm limits within 100 pc}
+\shortauthors{Jewiss}
+
+\begin{document}
+
+\title{Far-infrared limits on cold (10--150\,K) partial Dyson swarms around stars within 100\,pc}
+
+\author[0009-0004-1723-760X]{James Jewiss}
+\affiliation{Independent researcher, Kent, UK}
+\email{[EMAIL ADDRESS TO BE ADDED]}
+\correspondingauthor{James Jewiss}
+
+\begin{abstract}
+Project Hephaistos set upper limits on partial Dyson spheres with radiators at 100--1000\,K. Colder radiators would emit mainly in the far-infrared, where existing limits are few. I extend the Hephaistos-style analysis down to 10\,K for 205,621 Gaia DR3 stars within 100\,pc (163,638 of them M dwarfs). I use the AKARI FIS Bright Source Catalogue and the IRAS Point and Faint Source Catalogues, a covering fraction $\gamma$ with energy conservation, local catalogue detection limits, and position-shifted control runs to measure chance alignments. At $T=50$\,K, fewer than $8.8\times10^{-5}$ of the 204,225 testable stars host a swarm with $\gamma\geq0.9$ (95\% confidence). The limit is $7.7\times10^{-5}$ for all 41,311 FGK stars between 20 and 50\,K, and $1.1\times10^{-4}$ for 162,242 M dwarfs. At $\gamma\geq0.01$ only about 22,000 mostly FGK stars can be tested, giving $\lesssim4.4\times10^{-4}$. For the Herschel DEBRIS and DUNES stars within 20\,pc, the per-star limits reach a median $\gamma\approx4\times10^{-6}$ (FGK) and $8\times10^{-5}$ (M) at 50\,K. All 276 far-infrared candidates are accounted for by known debris discs, young stars, photospheric emission from giants, and the 203.5 matches expected by chance. These are catalogue-sensitivity limits, not a new survey.
+\end{abstract}
+
+\keywords{Technosignatures (2128) --- Search for extraterrestrial intelligence (2127) --- Infrared excess (788) --- Debris disks (363)}
+
+\section{Introduction}
+A civilisation that intercepts a fraction $\gamma$ of its star's light must dim the star and re-radiate that power as waste heat \citep{Dyson1960,Wright2020}. Searches have used IRAS \citep{Carrigan2009} and WISE \citep{Wright2014}. Project Hephaistos combined Gaia, 2MASS and WISE to set upper limits on partial Dyson spheres at 100--1000\,K \citep{Suazo2022} and to identify seven candidates \citep{Suazo2024}. Background dust-obscured galaxies can probably account for those candidates \citep{Ren2024,Ren2026}, and later papers characterised them further and observed two with JWST \citep{Korn2026,Zackrisson2026}.
+
+\citet{Suazo2022} noted that radiators colder than about 100\,K would emit mainly in the far-infrared, which their WISE-based method does not reach. There are physical reasons to consider such cold radiators. Computation becomes cheaper per unit energy at low temperature, and \citet{Garrett2026} argued that the waste heat of cold computing could appear at far-infrared and submillimetre wavelengths. \citet{Logue2026} reported archival limits on cold ``Dyson radiators''. He used Herschel/PACS observations of the DUNES sample, the Herschel/PACS Point Source Catalogue and AKARI matched to Hipparcos FGK stars, and parametrised the radiators by their area.
+
+This note adds three things:
+(i) Hephaistos-style population limits in the same $(T,\gamma)$ parametrisation, with energy conservation, from 10 to 150\,K, overlapping the 100\,K edge of Hephaistos;
+(ii) the full Gaia DR3 100\,pc sample, including M dwarfs, which are 80\% of the stars;
+(iii) an explicit treatment of which stars are actually testable at each $(T,\gamma)$, with chance alignments measured rather than assumed.
+I also give per-star limits for the Herschel DEBRIS and DUNES samples, including the DEBRIS M dwarfs.
+
+\section{Data and method}
+\textit{Sample.} I started from the 372,226 Gaia DR3 \citep{Gaia2023} stars with parallax above 10\,mas and parallax over error above 10, with 2MASS \citep{Skrutskie2006} photometry. I kept stars with clean photometry ($C^*$ within $3\sigma$, $G$ signal-to-noise above 50), RUWE below 1.4 and few multiple-peak windows. I removed white dwarfs with a colour--magnitude cut, leaving 205,621 stars: 163,638 M, 24,496 K, 8,868 G, 7,947 F and 672 OBA. These classes are assigned by $BP-RP$ colour. Effective temperature and bolometric correction come from the \citet{Pecaut2013} table. A robustness run without the quality cuts (274,765 stars) gives $f_{95}=8.7\times10^{-5}$ at 50\,K and $\gamma\geq0.9$ for all stars, against $8.8\times10^{-5}$ in the main sample, and $1.1\times10^{-4}$ for M dwarfs in both. The FGK limit becomes $5.4\times10^{-5}$, because the larger FGK sample has no candidates at 20--50\,K either. At small $\gamma$ the two samples differ more, by up to a factor of about 3, because few stars are testable there.
+
+\textit{Far-infrared catalogues.} I used the AKARI FIS Bright Source Catalogue v1 \citep[427,071 sources;][]{Kawada2007,Yamamura2010} at 65, 90, 140 and 160\,$\mu$m, the IRAS Point Source Catalog (245,889 sources) at 60 and 100\,$\mu$m, and the IRAS Faint Source Catalog (173,044 sources) at 60\,$\mu$m for $|b|>10^\circ$ \citep{Neugebauer1984,Moshir1989}. I propagated stellar positions to each mission epoch with Gaia proper motions. I matched within 20$''$ for AKARI and within the larger of 20$''$ and the error-ellipse major axis for IRAS. Only quality-3 (reliable) detections count. For stars without a source, I used a local detection limit: the peak of the log\,$N$--log\,$S$ distribution of quality-3 sources in each HEALPix cell (nside 8, 7.3$^\circ$ across). This is never lower than the documented floor, 0.55\,Jy at 90\,$\mu$m for AKARI \citep{Yamamura2010}. My all-sky peaks are 0.58\,Jy at 90\,$\mu$m for AKARI, 0.67 and 1.82\,Jy at 60 and 100\,$\mu$m for the IRAS PSC, and 0.22\,Jy at 60\,$\mu$m for the IRAS FSC. IRAS upper limits are used where given.
+
+\textit{Model.} The swarm absorbs a fraction $\gamma$ of the stellar luminosity and re-emits it as a $T$ blackbody, while the star is dimmed by the same fraction. Relative to the observed (dimmed) bolometric flux $F_{\rm bol}$, the radiator flux density is
+\begin{equation}
+F_\nu^{\rm rad}=\frac{\gamma}{1-\gamma}\,F_{\rm bol}\,\frac{\pi B_\nu(T)}{\sigma T^4}\,K(T),
+\end{equation}
+where $K$ is the catalogue colour correction. For AKARI I took $K$ from the release-note table. For IRAS I took it from the Explanatory Supplement, held at its 40\,K value below 40\,K. For Herschel/PACS I used a top-hat estimate capped at 1. Each choice can only weaken a limit. The photosphere is the Rayleigh--Jeans extrapolation of $K_s$. For each star and temperature, $\gamma_{\max}$ is the largest $\gamma$ consistent with every band. A detection allows up to $S_{\rm obs}(1+2\epsilon)$ minus the photosphere, where $\epsilon$ is the fractional error; a non-detection allows up to the upper limit or the local limit. The testability threshold $\gamma_{\rm det}$ is the smallest $\gamma$ that would have been detected had no source been present.
+
+\textit{Statistics.} At each $(T,\gamma_0)$ a star is untested if $\gamma_0<\gamma_{\rm det}$. Otherwise it is excluded if $\gamma_{\max}<\gamma_0$, or a candidate if a reliable detection allows the swarm. Every candidate, including debris discs, counts as a possible swarm. I quote two numbers. The first, $f_{\rm comp}=(N_{\rm cand}+N_{\rm untested})/N$, is the Suazo-style hard bound for the whole group. The second, $f_{95}$, is the one-sided 95\% Poisson upper limit on $N_{\rm cand}$ divided by the number of testable stars. $f_{95}$ also allows for the 1.7\% of sky that AKARI did not observe \citep{Yamamura2010} and the 4\% that IRAS did not cover \citep{Carrigan2009}. Because a swarm with small $\gamma$ is detectable only around nearby, luminous stars, $f_{95}$ at small $\gamma$ applies to that testable subset, not to the whole group.
+
+\textit{Chance alignments.} I repeated the whole per-star step with every star shifted by 3$'$ in each of four directions. Within 20$''$ there are 228 real AKARI matches against a mean of 202 shifted ones, so most stellar AKARI matches are chance. Within 20$''$ the IRAS PSC gives 1,769 against 118.5, and the FSC 3,141 against 87, mainly because IRAS detects the photospheres of bright stars.
+
+\textit{Herschel.} For the 204 DEBRIS and DUNES FGK stars within 20\,pc with PACS 100\,$\mu$m fluxes and photospheric predictions \citep{MoroMartin2015}, and the 94 DEBRIS M dwarfs with 100 and 160\,$\mu$m fluxes \citep{Lestrade2025}, I allowed an excess of $\max(F_{\rm obs}-F_{\rm phot},0)+3\sigma$. So a known disc can hide a swarm of up to its own brightness. $F_{\rm bol}$ comes from the tabulated luminosity (FGK) or from Gaia (M; 85 of the 94 stars match).
+
+\textit{Vetting.} I vetted every candidate in four ways: with SIMBAD \citep{Wenger2000}, queried through the CfA mirror; with the infrared-excess census of \citet{CottenSong2016} and the Spitzer debris-disc catalogue of \citet{Chen2014}; with the Herschel disc flags; and by checking the 45$''$ around each star for galaxies, young stellar objects and interstellar-medium sources.
+
+\section{Results}
+Table~\ref{tab:lim} and Figure~\ref{fig:map} give the population limits. Near the top of the covering-fraction range, almost every star is testable from 20 to 150\,K. At $T=50$\,K and $\gamma\geq0.9$, 204,225 stars (99.3\%) are testable. Only 10 are candidates, against 11.8 expected by chance, so $f_{95}=8.8\times10^{-5}$. The hard bound is $f_{\rm comp}=6.8\times10^{-3}$. For FGK stars, all 41,311 are excluded at 20--50\,K with $\gamma\geq0.9$: $f_{\rm comp}=0$ and $f_{95}=7.7\times10^{-5}$. At 100\,K, $f_{\rm comp}=2.4\times10^{-5}$ (one star, in the Galactic plane, matched to an ATLASGAL clump), which is comparable to the Hephaistos 100\,pc bound at warmer temperatures \citep{Suazo2022}. At 10\,K the catalogues lose sensitivity, and most M dwarfs cannot be tested at any $\gamma$.
+
+\textit{M dwarfs against FGK stars.} M dwarfs are faint, so their limits come from numbers, not depth. At 50\,K and $\gamma\geq0.9$, 162,242 M dwarfs give $f_{95}=1.1\times10^{-4}$, close to the FGK value. At $\gamma\geq0.1$, however, only 21,536 M dwarfs (13\%) are testable, against 98\% of FGK stars. At $\gamma\geq0.01$ only 712 M dwarfs are testable ($f_{95}=7\times10^{-3}$), against 22,127 FGK stars ($4.4\times10^{-4}$). The median $\gamma_{\rm det}$ at 50\,K is about 0.01 for FGK stars and 0.3 for M dwarfs (Figure~\ref{fig:map}d). OBA stars (672) are excluded down to $\gamma\approx0.01$ from 20 to 150\,K ($f_{95}=4.7\times10^{-3}$).
+
+\textit{Herschel depth.} The pointed PACS data are three to four orders of magnitude deeper per star. For 202 DEBRIS and DUNES FGK stars, the median $\gamma_{\max}$ is $4\times10^{-6}$ at 50\,K (10th to 90th percentile $1\times10^{-6}$ to $4\times10^{-5}$), $8\times10^{-6}$ at 20\,K and $7\times10^{-4}$ at 10\,K. For 85 DEBRIS M dwarfs it is $8\times10^{-5}$ at both 20 and 50\,K ($1\times10^{-5}$ to $3\times10^{-4}$ at 50\,K). With so few stars, the population limits are modest: 202 FGK stars excluding $\gamma\geq10^{-3}$ from 20 to 100\,K give $f\leq1.5\times10^{-2}$, and 85 M dwarfs give $f\leq3.5\times10^{-2}$.
+
+\textit{Candidates.} 276 stars have a reliable detection that leaves room for a swarm somewhere on the grid. The shifted runs give 190--212 (mean 203.5). Of the 276:
+\begin{itemize}
+\item 48 are known infrared-excess or debris-disc hosts, such as q$^1$\,Eri, HD\,107146, HD\,172555, HR\,4796A and 49\,Cet.
+\item 5 are young stars.
+\item 13 are evolved giants whose far-infrared photospheres exceed the $K_s$ extrapolation.
+\item 30 have a galaxy within 45$''$.
+\item 124 lie at $|b|<5^\circ$ or have an interstellar or infrared source in the beam.
+\item 56 have no identified source.
+\end{itemize}
+Removing the disc hosts, young stars and giants leaves 210, consistent with the chance expectation. No unexplained excess population remains. Of the 56 unexplained stars, 44 (37 M, 6 K and one G) are matched to sources of median flux 0.67\,Jy, which would need $\gamma\gtrsim0.1$. The remaining 12 allow smaller swarms. Examples are StKM\,1-1210, an M dwarf at 24\,pc with a 0.26\,Jy IRAS FSC 60\,$\mu$m source ($\gamma\approx0.01$ at 50\,K), and HD\,211506, an F star at 90\,pc ($\gamma\approx10^{-3}$). These could be checked against WISE and Herschel images, but their number matches chance.
+
+\section{Comparison with previous work}
+Below 100\,K these limits continue the Hephaistos limits \citep{Suazo2022}, with the same $\gamma$ definition. They also continue the IRAS 100--600\,K limits of \citet{Carrigan2009}. The 100--150\,K overlap does not reproduce Hephaistos exactly, because WISE is far deeper per star than AKARI or IRAS.
+
+\citet{Logue2026} is the closest work, and I do not claim to be the first. He reports zero unexplained excesses among 177 DUNES FGK stars ($f_{\rm occ}\leq1.7\%$ at 50\,K), $f_{\rm occ}\leq0.12\%$ from 137 Herschel/PACS Point Source Catalogue matches among 30,504 Gaia FGK stars, and $f_{\rm occ}\leq0.02\%$ from AKARI and 13,037 Hipparcos FGK stars. His public code \citep{LogueCode2026} assumes a uniform 2\,Jy AKARI sensitivity, matches at 30$''$ to quality $\geq2$ sources, and uses the zero-detection Poisson value ($\mu_{95}=3.0$) for the AKARI tier. For DUNES it assumes a uniform 1\,mJy threshold. He parametrises radiators by area at fixed temperature, independent of the host luminosity.
+
+The present work differs in three ways. It uses the documented 0.55\,Jy AKARI limit and local limits, adds IRAS, counts every candidate against a measured chance rate, and uses per-star Herschel fluxes and errors (median $\sigma_{100}=2.1$\,mJy for the FGK stars). It conserves energy in $\gamma$, as Hephaistos does. And it includes M dwarfs. For the largest swarms, the FGK limit here ($7.7\times10^{-5}$) is about 2.6 times tighter than Logue's AKARI tier, mainly because Gaia supplies a larger sample. The Herschel FGK population limit ($1.5\times10^{-2}$) is similar to his DUNES value. The two parametrisations are not directly interchangeable.
+
+\section{Limitations}
+These are catalogue-sensitivity limits: a non-detection rules out only emission above the local survey limit. I used no new photometry or images. AKARI has no per-source position errors in VizieR, so I used a fixed match radius. Radiators are treated as isotropic single-temperature blackbodies. Galactic cirrus is handled only through the local limits, the $|b|<5^\circ$ flag and the vetting, not through a cirrus model. I did not use the Herschel/PACS Point Source Catalogue, which has no coverage map, or the SPIRE Point Source Catalogue. DEBRIS A stars were not available in VizieR.
+
+\begin{figure*}[t]
+\plotone{coldlimits_exclusion.pdf}
+\caption{(a)--(c) One-sided 95\% upper limits $f_{95}$ on the fraction of testable stars hosting a swarm with covering fraction $\geq\gamma$ at radiator temperature $T$, for all stars, FGK stars and M dwarfs (AKARI FIS and IRAS). Contours mark $10^{-4}$, $10^{-3}$ and $10^{-2}$. The white dashed line marks where half the group is testable, and grey cells have no testable stars. Project Hephaistos covers $T\geq100$\,K (dotted line). (d) Median and 10th--90th percentile per-star limits for the Herschel DEBRIS and DUNES samples (solid), compared with the median AKARI and IRAS testability threshold (dashed).\label{fig:map}}
+\end{figure*}
+
+\begin{deluxetable*}{lcccccc}
+\tablecaption{95\% upper limits $f_{95}$ on the hosting fraction, with the number of testable stars in brackets.\label{tab:lim}}
+\tablehead{\colhead{$T$ (K)} & \colhead{All, $\gamma\geq0.9$} & \colhead{All, $\gamma\geq0.01$} & \colhead{FGK, $\gamma\geq0.9$} & \colhead{FGK, $\gamma\geq0.01$} & \colhead{M, $\gamma\geq0.9$} & \colhead{M, $\gamma\geq0.1$}}
+\startdata
+\input{table1_rows.tex}
+\enddata
+\tablecomments{Grid values nearest the stated $\gamma$ are used (0.9, 0.0095 and 0.092). \nodata{} marks cells with fewer than 100 testable stars. The full grid is in \texttt{population\_limits\_by\_class.csv}.}
+\end{deluxetable*}
+
+\section{Conclusions}
+Fewer than about $10^{-4}$ of stars within 100\,pc host partial Dyson swarms that intercept most of their starlight and radiate at 15--150\,K (95\% confidence). FGK stars reach $\gamma\approx0.01$ at $\lesssim4\times10^{-4}$, and the nearest Herschel targets reach $\gamma\sim10^{-5}$ to $10^{-4}$ per star. For M dwarfs, the archival far-infrared data constrain only swarms with $\gamma\gtrsim0.1$. Deeper far-infrared and submillimetre surveys would be needed to reach the small covering fractions that cold-computing scenarios might favour \citep{Garrett2026}.
+
+\textit{Data availability:} the scripts, tables and figure are archived on Zenodo (doi:10.5281/zenodo.25058998) and on GitHub (\url{https://github.com/eethon88/alien-starmind-search}, folder \texttt{coldlimits/}).
+
+\begin{acknowledgments}
+AI disclosure: Under my supervision, an AI agent (Grok Bot) wrote and ran the analysis code, drafted the text and gathered references. I verified all content and take full responsibility for it.
+This work used data from the ESA mission {\it Gaia}, processed by the Gaia Data Processing and Analysis Consortium (DPAC); from the Two Micron All Sky Survey; from AKARI, a JAXA project with the participation of ESA; from IRAS; from {\it Herschel}, an ESA space observatory with science instruments provided by European-led Principal Investigator consortia and with important participation from NASA; and the SIMBAD database and VizieR catalogue service (CDS, Strasbourg; CfA mirrors).
+\end{acknowledgments}
+
+\facilities{Gaia, CTIO:2MASS, FLWO:2MASS, AKARI, IRAS, Herschel (PACS)}
+
+\begin{thebibliography}{}
+\bibitem[{Carrigan(2009)}]{Carrigan2009} Carrigan, R.~A. 2009, ApJ, 698, 2075, \doi{10.1088/0004-637X/698/2/2075}
+\bibitem[{Chen et al.(2014)}]{Chen2014} Chen, C.~H., Mittal, T., Kuchner, M., et al. 2014, ApJS, 211, 25, \doi{10.1088/0067-0049/211/2/25}
+\bibitem[{Cotten \& Song(2016)}]{CottenSong2016} Cotten, T.~H., \& Song, I. 2016, ApJS, 225, 15, \doi{10.3847/0067-0049/225/1/15}
+\bibitem[{Dyson(1960)}]{Dyson1960} Dyson, F.~J. 1960, Science, 131, 1667, \doi{10.1126/science.131.3414.1667}
+\bibitem[{Gaia Collaboration et al.(2023)}]{Gaia2023} Gaia Collaboration, Vallenari, A., Brown, A.~G.~A., et al. 2023, A\&A, 674, A1, \doi{10.1051/0004-6361/202243940}
+\bibitem[{Garrett(2026)}]{Garrett2026} Garrett, M. 2026, arXiv:2608.31153
+\bibitem[{Kawada et al.(2007)}]{Kawada2007} Kawada, M., Baba, H., Barthel, P.~D., et al. 2007, PASJ, 59, S389, \doi{10.1093/pasj/59.sp2.S389}
+\bibitem[{Korn et al.(2026)}]{Korn2026} Korn, A.~J., Suazo, M., Zackrisson, E., et al. 2026, arXiv:2607.25701
+\bibitem[{Lestrade et al.(2025)}]{Lestrade2025} Lestrade, J.-F., et al. 2025, A\&A, 694, A123, \doi{10.1051/0004-6361/202451673}
+\bibitem[{Logue(2026a)}]{Logue2026} Logue, R.~T. 2026a, Preprints, \doi{10.20944/preprints202611.1313.v1} (not peer reviewed)
+\bibitem[{Logue(2026b)}]{LogueCode2026} Logue, R.~T. 2026b, Zenodo, \doi{10.5281/zenodo.19475447}
+\bibitem[{Moro-Mart{\'\i}n et al.(2015)}]{MoroMartin2015} Moro-Mart{\'\i}n, A., Marshall, J.~P., Kennedy, G., et al. 2015, ApJ, 801, 143, \doi{10.1088/0004-637X/801/2/143}
+\bibitem[{Moshir et al.(1989)}]{Moshir1989} Moshir, M., et al. 1989, IRAS Faint Source Catalog, $|b|>10^\circ$, Version 2.0, VizieR II/156A
+\bibitem[{Neugebauer et al.(1984)}]{Neugebauer1984} Neugebauer, G., Habing, H.~J., van Duinen, R., et al. 1984, ApJL, 278, L1, \doi{10.1086/184209}
+\bibitem[{Pecaut \& Mamajek(2013)}]{Pecaut2013} Pecaut, M.~J., \& Mamajek, E.~E. 2013, ApJS, 208, 9, \doi{10.1088/0067-0049/208/1/9}
+\bibitem[{Ren et al.(2024)}]{Ren2024} Ren, T., Garrett, M.~A., \& Siemion, A.~P.~V. 2024, RNAAS, 8, 145, \doi{10.3847/2515-5172/ad5017}
+\bibitem[{Ren et al.(2026)}]{Ren2026} Ren, T., Garrett, M.~A., Zackrisson, E., et al. 2026, MNRAS, 554, stag1558, \doi{10.1093/mnras/stag1558}
+\bibitem[{Skrutskie et al.(2006)}]{Skrutskie2006} Skrutskie, M.~F., Cutri, R.~M., Stiening, R., et al. 2006, AJ, 131, 1163, \doi{10.1086/498708}
+\bibitem[{Suazo et al.(2022)}]{Suazo2022} Suazo, M., Zackrisson, E., Wright, J.~T., Korn, A.~J., \& Huston, M. 2022, MNRAS, 512, 2988, \doi{10.1093/mnras/stac280}
+\bibitem[{Suazo et al.(2024)}]{Suazo2024} Suazo, M., Zackrisson, E., Mahto, P.~K., et al. 2024, MNRAS, 531, 695, \doi{10.1093/mnras/stae1186}
+\bibitem[{Wenger et al.(2000)}]{Wenger2000} Wenger, M., Ochsenbein, F., Egret, D., et al. 2000, A\&AS, 143, 9, \doi{10.1051/aas:2000332}
+\bibitem[{Wright et al.(2014)}]{Wright2014} Wright, J.~T., Mullan, B., Sigurdsson, S., \& Povich, M.~S. 2014, ApJ, 792, 26, \doi{10.1088/0004-637X/792/1/26}
+\bibitem[{Wright(2020)}]{Wright2020} Wright, J.~T. 2020, SerAJ, 200, 1, \doi{10.2298/SAJ2000001W}
+\bibitem[{Yamamura et al.(2010)}]{Yamamura2010} Yamamura, I., Makiuti, S., Ikeda, N., et al. 2010, AKARI/FIS All-Sky Survey Bright Source Catalogue Version 1.0 Release Note (ISAS/JAXA), VizieR II/298
+\bibitem[{Zackrisson et al.(2026)}]{Zackrisson2026} Zackrisson, E., Bik, A., Ali Asgar, A., et al. 2026, arXiv:2607.09460
+\end{thebibliography}
+
+\end{document}

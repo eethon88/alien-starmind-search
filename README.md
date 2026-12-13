@@ -1,4 +1,4 @@
-# Hunting the Alien Starmind: a search for Dyson-swarm waste heat within 100 pc
+# Hunting the Alien Starmind: Dyson-swarm waste-heat searches within 100 pc
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25058998.svg)](https://doi.org/10.5281/zenodo.25058998)
 
@@ -6,7 +6,12 @@ A citizen-science search of every nearby star in public survey data for the sign
 
 **Result: no technosignature.** Everything flagged has a natural or likely contaminating explanation. Five stars are listed below for follow-up.
 
-Author: James Jewiss (independent researcher, Kent, UK). Paper: a *Research Notes of the AAS* manuscript is in [`paper/`](paper/).
+Author: James Jewiss (independent researcher, Kent, UK). This repository holds two pieces of work:
+
+| Paper | Folder | What it does |
+|---|---|---|
+| **1. A null search for Dyson-swarm waste heat within 100 pc** (warm WISE excess, optical dimming, far-infrared excess, light-curve test) | repository root, [`round2/`](round2/), [`paper/`](paper/) | Results below under "The science in brief". Manuscript in the *Research Notes of the AAS* format in `paper/`. |
+| **2. Far-infrared limits on cold (10–150 K) partial Dyson swarms around stars within 100 pc** | [`coldlimits/`](coldlimits/) | Hephaistos-style population limits on the fraction of 205,621 Gaia DR3 stars (163,638 of them M dwarfs) that could host a swarm with radiators at 10–150 K, from AKARI and IRAS, plus per-star Herschel depth for DEBRIS and DUNES stars. At 50 K fewer than 8.8×10⁻⁵ of testable stars host a swarm with covering fraction γ ≥ 0.9 (95%). Scripts, tables, figure and the paper (LaTeX and PDF) are in `coldlimits/`; see [`coldlimits/README.md`](coldlimits/README.md). |
 
 ## The science in brief
 
@@ -39,6 +44,8 @@ Positions are Gaia DR3 (epoch J2016.0). W3 excess is in magnitudes above the pho
 Full shortlists: `data/ranked_candidates.csv` (round 1) and `round2/lc_classified.csv`, `round2/targets_vetted.csv` (round 2).
 
 ## Repository layout
+
+The cold-radiator work (paper 2) lives in [`coldlimits/`](coldlimits/), with its own README, scripts, tables, figure and paper. The listing below is for paper 1.
 
 ```
 00_sed_model.py … 05_plots.py   Round 1 pipeline (run from the repository root)
@@ -89,12 +96,14 @@ Large intermediate files (`data/gaia.csv.gz`, `data/allwise.csv.gz`, `data/tmass
 - **AKARI FIS Bright Source Catalogue** (VizieR II/298) and **IRAS Point Source Catalogue** (VizieR II/125), via the CfA VizieR mirror
 - **SIMBAD**, **NVSS** and **FIRST** for vetting
 
+The cold-radiator paper additionally uses the IRAS Faint Source Catalog (VizieR II/156A), the Herschel DEBRIS and DUNES tables (VizieR J/ApJ/801/143 and J/A+A/694/A123) and debris-disc catalogues (J/ApJS/225/15 and J/ApJS/211/25); see `coldlimits/README.md`.
+
 Please acknowledge these surveys as their teams request if you reuse the results (see the acknowledgements in `paper/rnaas_starmind.tex`).
 
 ## AI assistance
 
-The analysis code and the manuscript draft were produced with the help of an AI agent (Grok Bot) under the author's supervision. The author is responsible for the content.
+The analysis code and the manuscript drafts of both papers were produced with the help of an AI agent (Grok Bot) under the author's supervision. The author is responsible for the content.
 
 ## Citation and licence
 
-If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (archived on Zenodo: concept DOI [10.5281/zenodo.25058998](https://doi.org/10.5281/zenodo.25058998), v1.0.0 DOI [10.5281/zenodo.25058999](https://doi.org/10.5281/zenodo.25058999)). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).
+If you use this work, please cite it using [`CITATION.cff`](CITATION.cff) (archived on Zenodo: concept DOI [10.5281/zenodo.25058998](https://doi.org/10.5281/zenodo.25058998), v1.0.0 DOI [10.5281/zenodo.25058999](https://doi.org/10.5281/zenodo.25058999); v2.0.0 adds the cold-radiator paper). Code is released under the MIT licence; data tables, figures and text are released under CC BY 4.0. See [`LICENSE`](LICENSE).
