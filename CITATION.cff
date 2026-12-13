@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25058999
     description: "Version DOI for v1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25157208
+    description: "Version DOI for v3.0.0 (adds the darkforest/ missing-light search)"
 repository-code: "https://github.com/eethon88/alien-starmind-search"
 license: MIT
 keywords:
